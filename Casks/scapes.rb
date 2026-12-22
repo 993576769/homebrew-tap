@@ -10,7 +10,7 @@ cask "scapes" do
   desc "Menu bar wallpaper picker with automatic rotation from Unsplash"
   homepage "https://github.com/993576769/Scapes"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Scapes.app"
 end
