@@ -1,9 +1,9 @@
 cask "scapes" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.4"
-  sha256 arm:   "054fee2ec68bca4d577cdbbb6060e6a5adaf9e38ac444fd1d5fc9deda5d55887",
-         intel: "eb8d5b108450880267485ff84a0b22b5aa6f3c69a6c92782ec6a1d9567acecf7"
+  version "0.1.5"
+  sha256 arm:   "c2b440a456ac10782cc901742890c79822e580b3b092f571ffbdc1fbd990599e",
+         intel: "17cc3e7ca6d30b8812375ee99177cf09d3e34dd990caacb7e5f4c68295a553ee"
 
   url "https://github.com/993576769/Scapes/releases/download/v#{version}/Scapes-v#{version}-macOS-#{arch}.zip"
   name "Scapes"
